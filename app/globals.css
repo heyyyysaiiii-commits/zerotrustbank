@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --surface: #ffffff;
+  --surface-muted: #f4f6f8;
+  --surface-sunken: #eef1f5;
+  --ink: #101a2b;
+  --ink-soft: #4c5768;
+  --ink-faint: #7c8494;
+  --border: #dbe0e7;
+  --border-strong: #b9c1cd;
+  --accent: #1f3a5f;
+  --accent-soft: #e8eef6;
+  --nav-bg: #0d1626;
+  --nav-ink: #c6cede;
+  --nav-ink-active: #ffffff;
+
+  --state-allow: #146c43;
+  --state-allow-bg: #e5f4ea;
+  --state-warn: #8a6300;
+  --state-warn-bg: #fbf0d3;
+  --state-elevated: #a3480a;
+  --state-elevated-bg: #fbe8d8;
+  --state-block: #9e2626;
+  --state-block-bg: #f9e2e2;
+  --state-info: #1f3a5f;
+  --state-info-bg: #e8eef6;
+}
+
+@theme inline {
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-nav-bg: var(--nav-bg);
+  --color-nav-ink: var(--nav-ink);
+  --color-nav-ink-active: var(--nav-ink-active);
+
+  --color-allow: var(--state-allow);
+  --color-allow-bg: var(--state-allow-bg);
+  --color-warn: var(--state-warn);
+  --color-warn-bg: var(--state-warn-bg);
+  --color-elevated: var(--state-elevated);
+  --color-elevated-bg: var(--state-elevated-bg);
+  --color-block: var(--state-block);
+  --color-block-bg: var(--state-block-bg);
+  --color-info: var(--state-info);
+  --color-info-bg: var(--state-info-bg);
+
+  --font-display: "IBM Plex Sans", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--surface-muted);
+  color: var(--ink);
+  font-family: var(--font-display);
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.font-data {
+  font-family: var(--font-data);
+}
